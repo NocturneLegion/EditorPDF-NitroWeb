@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+server.log
+.sessions/
+
+# Node / Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+static/
+*.tsbuildinfo
+
+# Compiled executable (regenerated via Instalar_y_Compilar.bat)
+*.exe
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+.idea/
